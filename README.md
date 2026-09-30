@@ -1,39 +1,31 @@
 # Hi, I'm Jaume 👋
 
-Data-driven Senior Business Analyst specialising in **Governance, Risk & Compliance (GRC)** and **Data Analytics**.  
-> Currently Transitioning **From Senior GRC Business Analyst → Data Analyst**
+### Senior Business Analyst | GRC & Data Analytics
 
-🔎 **Focus:** Risk & Compliance Analytics, Dashboards and Reporting  
-🧮 **Tech:** SQL (T‑SQL, PostgreSQL), Power BI, Excel  
-🏦 **Domain Expertise**: Risk Analytics, Compliance Data, Financial Services  
-🎯 **Goal:** Grow into a dedicated Data Analyst / Data Scientist role in Risk & Finance
+Data-driven Senior Business Analyst specialising in **Governance, Risk & Compliance (GRC)**, with experience using data analysis, SQL, Power BI and Excel to support risk reporting, dashboards and business decision-making.
+> Currently developing my career towards **Data Analytics**, with a focus on **Risk & Financial Services**.
 
-### 🛠 Tech & Tools
+### 🎯 Focus
 
-**Data & BI**
-- SQL (T‑SQL, PostgreSQL): Joins, CTEs, Window Functions
-- Power BI (Data Modelling, DAX, Dashboards)
-- Excel (Power Query, Pivot Tables, Office Scripts)
+- Risk & Compliance Analytics
+- Data Analysis & Reporting
+- SQL & Data Modelling
+- Power BI Dashboards
+- Financial Services
 
-**GRC Platforms**
-- Archer GRC
-- ServiceNow GRC
+### 🛠 Tools
 
-**Other**
-- Git & GitHub
-- Power Automate
-- PowerShell
-- Microsoft Project, Microsoft Visio
+- **SQL:** T-SQL, PostgreSQL
+- **BI & Analytics:** Power BI, Excel, Power Query, DAX
+- **GRC:** Archer GRC
+- **Automation:** Power Automate, PowerShell, JavaScript (REST APIs)
+- **Other:** Git & GitHub, Microsoft Visio, Microsoft Project
 
-### 📊 Featured Projects
+### 📊 Portfolio
 
-Welcome to my portfolio, where I showcase my [projects](https://github.com/jbonells/Portfolio/blob/main/README.md).
+Welcome to my portfolio, where I showcase my data analytics projects and learning journey.
 
-### 🔧 What I’m Working On
-
-- Building a Portfolio of Risk / Compliance Analytics Projects using SQL, Excel and Power BI  
-- Exploring Python for Data Analysis and Basic Machine Learning (ML) on Risk Datasets  
-- Documenting my **Roadmap** from GRC Business Analyst → Data Analyst → Data Scientist
+👉 **[View My Portfolio](https://github.com/jbonells/Portfolio/blob/main/README.md)**
 
 ## 📫 Get in Touch
 
