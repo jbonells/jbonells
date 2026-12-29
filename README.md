@@ -25,7 +25,7 @@ Data-driven Senior Business Analyst specialising in **Governance, Risk & Complia
 
 Welcome to my portfolio, where I showcase my data analytics projects and learning journey.
 
-👉 **[View My Portfolio](https://github.com/jbonells/Portfolio/blob/main/README.md)**
+👉 **[View Portfolio](https://github.com/jbonells/Portfolio/blob/main/README.md)**
 
 ## 📫 Get in Touch
 
